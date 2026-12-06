@@ -1,0 +1,6 @@
+{
+  "CHAOSMOD-MIXED_ATTACK.title": "混合打",
+  "CHAOSMOD-MIXED_ATTACK.description": "造成{Damage:diff()}点伤害。给予{Debuff:diff()}层虚弱与易伤。奥斯提造成等于其当前生命值的伤害。激发最右侧的充能球。",
+  "CHAOSMOD-MIXED_DEFENSE.title": "混合防",
+  "CHAOSMOD-MIXED_DEFENSE.description": "获得{Block:diff()}点格挡。弃掉1张手牌。召唤{Summon:diff()}。生成1个闪电充能球。"
+}
