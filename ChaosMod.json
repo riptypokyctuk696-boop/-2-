@@ -1,0 +1,17 @@
+{
+  "id": "ChaosMod",
+  "name": "Chaos - Fool Override",
+  "author": "User design / ChatGPT prototype",
+  "description": "Native FOOL gameplay override: five-class card rewards, Chaos Core and two hybrid starter cards. Colorless shop/relic sources are unchanged.",
+  "version": "v0.3.0",
+  "min_game_version": "0.114.0",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.9"
+    }
+  ]
+}
