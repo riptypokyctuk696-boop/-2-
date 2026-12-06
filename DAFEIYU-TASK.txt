@@ -1,0 +1,25 @@
+大肥鱼：混沌 · 愚者替换版 ChaosMod v0.3.0 构建、安装、测试及 GitHub 发布任务
+
+一、部署
+1. 退出游戏，勿更改其他 Mod；项目是原生 FOOL 替换版，不会新增一个角色。
+2. 解压 ZIP，在包含 ChaosMod.csproj 的目录执行：
+   powershell -ExecutionPolicy Bypass -File .\build-and-install.ps1 -GameDir "D:\SteamLibrary\steamapps\common\Slay the Spire 2"
+3. 脚本先编译并校验，后备份旧 DLL/PCK/JSON 并安装；若报错，请记录完整报错、核对游戏版本和 BaseLib 版本。严禁擅自改平衡数值。
+
+二、v0.3.0 指定改动验收（务必实测）
+A. 混沌核心：每场战斗开始召唤 5；之后每回合不再自动召唤；战斗胜利回血 2。
+B. 混合打：伤害 8 / 10，奥斯提造成其当前生命值全额伤害，1/2 层虚弱和易伤，激发最右球。
+C. 混合防：格挡 10 / 12，弃 1，召唤 3 / 5，生成闪电球而非冰霜球。
+D. 自然奖励：仅五原版职业的职业卡；无色牌从自然奖励排除，但商店/遗物/特殊来源仍可提供无色牌。
+E. 仍是 FOOL：73 HP、3 费、12 张初始牌，初始 2 颗辉星、2 空球槽、1 闪电球、额外抽 1。
+F. SpireAdvisor：选择 FOOL 模型，按 F10，核实真正打牌/选牌/走图。只会给动作概率不算通过。
+
+三、GitHub 发布
+GitHub 接口在本会话无法直接创建新仓库，因此此包已经附上 publish-to-github.ps1。
+在你的电脑安装 Git 和 GitHub CLI，运行 gh auth login；然后在项目根目录执行：
+   powershell -ExecutionPolicy Bypass -File .\publish-to-github.ps1 -Visibility private
+默认名称 sts2-chaos-fool-override。仅当主人决定公开分享时，改为 -Visibility public。
+若已有同名仓库，脚本会停止以避免覆盖。详细步骤见 docs/PUBLISH_GITHUB_zh-CN.md。
+
+四、报告
+完成后填写 TEST_REPORT_TEMPLATE.md，附编译命令、必要错误日志、GitHub 仓库 URL（若创建成功）以及任何修复 diff。
