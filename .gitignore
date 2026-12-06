@@ -1,0 +1,17 @@
+# Build output
+.godot/
+.nuget/
+obj/
+bin/
+.chaos-build-cache/
+*.log
+*.zip
+
+# Local tooling
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+__pycache__/
+.DS_Store
