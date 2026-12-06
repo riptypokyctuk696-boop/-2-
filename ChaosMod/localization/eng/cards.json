@@ -1,0 +1,6 @@
+{
+  "CHAOSMOD-MIXED_ATTACK.title": "Mixed Attack",
+  "CHAOSMOD-MIXED_ATTACK.description": "Deal {Damage:diff()} damage. Apply {Debuff:diff()} Weak and Vulnerable. Osty deals damage equal to its current HP. Evoke your rightmost Orb.",
+  "CHAOSMOD-MIXED_DEFENSE.title": "Mixed Defense",
+  "CHAOSMOD-MIXED_DEFENSE.description": "Gain {Block:diff()} Block. Discard 1 card. Summon {Summon:diff()}. Channel 1 Lightning."
+}
