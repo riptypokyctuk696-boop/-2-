@@ -15,3 +15,9 @@ bin/
 *.suo
 __pycache__/
 .DS_Store
+
+# Steam Workshop local staging, uploader, personal Steam item ID
+workshop/ChaosMod/content/
+workshop/ChaosMod/mod_id.txt
+workshop/ChaosMod/mod-uploader.log
+tools/

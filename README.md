@@ -63,11 +63,23 @@ powershell -ExecutionPolicy Bypass -File .\build-and-install.ps1 -GameDir "D:\St
 
 见 [CHANGELOG.md](CHANGELOG.md)：v0.3.0 根据多次实机测试，调整混沌核心、混合卡以及无色牌掉落规则。
 
-## GitHub 仓库与更新
+## GitHub 建仓和发布
 
-本项目已经托管在 **[混沌 Mod GitHub 仓库](https://github.com/riptypokyctuk696-boop/-2-)**。可以直接在页面选择 **Code → Download ZIP** 下载源码，解压后按上述安装步骤构建。
+本仓库目录已整理为可直接提交的 Git 项目。连接 GitHub CLI 后，可在项目根目录运行：
 
-要贡献修改或上传后续版本，可使用 GitHub 的 Fork/PR 工作流，或在拥有仓库写权限的电脑上执行 `git clone https://github.com/riptypokyctuk696-boop/-2-.git`，修改后 `git add .`、`git commit` 和 `git push`。仓库维护说明见 [GitHub 维护说明](docs/PUBLISH_GITHUB_zh-CN.md)。`publish-to-github.ps1` 也已改为同步到**现有仓库**，不会再另建同名仓库。
+```powershell
+# 初次使用先安装 Git for Windows 和 GitHub CLI，再登录：
+gh auth login
+# 默认创建私人仓库，避免意外公开；确认后可改成 -Visibility public：
+powershell -ExecutionPolicy Bypass -File .\publish-to-github.ps1 -Visibility private
+```
+
+脚本将创建 `sts2-chaos-fool-override` 仓库并推送源码。**不会发布游戏本体、游戏 DLL、构建缓存或个人日志**。如果想手动建仓，见 [GitHub 发布说明](docs/PUBLISH_GITHUB_zh-CN.md)。
+
+## Steam 创意工坊发布
+
+本仓库已包含 [工坊发布教程](docs/WORKSHOP_RELEASE_zh-CN.md)、`workshop/ChaosMod/workshop.json` 以及 `workshop-publish.bat`。
+发布者在 Windows 上**先完成游戏实机测试并编译安装**，再双击 `workshop-publish.bat`，即可从已安装的 `mods\ChaosMod` 生成工坊载荷并通过 Mega Crit 官方工具发布（默认私人可见）。Steam 工坊依赖 BaseLib，上传 `content/` 只包含 `ChaosMod.dll`、`ChaosMod.pck`、`ChaosMod.json`，不会上传源码或游戏本体。
 
 ## 项目结构
 
@@ -80,7 +92,9 @@ ChaosMod/localization/       简体中文、英文文本
 ChaosMod.csproj              C# 项目配置
 ChaosMod.json                Mod 清单
 build-and-install.ps1        Windows 编译安装
-publish-to-github.ps1        可选的一键建仓推送
+publish-to-github.ps1        同步至现有 GitHub 仓库
+workshop-publish.bat         工坊上传入口（私人测试）
+scripts/package-workshop.ps1 打包及调用官方上传器
 scripts/check_source.py      无游戏依赖的源码规格检查
 ```
 
