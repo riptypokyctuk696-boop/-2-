@@ -1,5 +1,8 @@
 {
   "CHAOSMOD-CHAOS_CORE.title": "混沌核心",
   "CHAOSMOD-CHAOS_CORE.description": "战斗结束时，回复2点生命值。战斗开始时，召唤5，额外抽1张牌，获得2颗辉星，获得2个空充能球位，并生成1个闪电充能球。",
-  "CHAOSMOD-CHAOS_CORE.flavor": "五种力量在同一颗核心中搏动。"
+  "CHAOSMOD-CHAOS_CORE.flavor": "五种力量在同一颗核心中搏动。",
+  "CHAOSMOD-ANCIENT_CHAOS_CORE.title": "先古混沌核心",
+  "CHAOSMOD-ANCIENT_CHAOS_CORE.description": "战斗结束时，回复3点生命值。战斗开始时，额外抽2张牌，召唤6，获得3个空充能球位，生成2个闪电充能球，获得4颗辉星。",
+  "CHAOSMOD-ANCIENT_CHAOS_CORE.flavor": "五种力量于此汇流。"
 }
